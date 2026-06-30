@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Uploaded files
+uploads/
+
+# VS Code
+.vscode/
+
+# Temporary files
+tempCodeRunnerFile.js
+
+# Logs
+npm-debug.log*
